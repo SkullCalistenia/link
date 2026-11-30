@@ -102,6 +102,23 @@ function go(id){
 }
 document.querySelectorAll("[data-go]").forEach(b=>b.addEventListener("click",()=>go(b.dataset.go)));
 const h=location.hash.slice(1);if(document.getElementById(h))go(h);
+
+/* ====== rastreio de visitas e cliques (Supabase: cliques_bio) ====== */
+(function(){
+  var URL_="https://mhdaqdatmkeqsbvnrigb.supabase.co/rest/v1/cliques_bio",KEY="sb_publishable_uLAM_6Dnm-q48vDfEL_NhA_k9bwIdnk";
+  var origem="direto";
+  try{var q=new URLSearchParams(location.search);origem=(q.get("src")||q.get("utm_source")||(document.referrer?new URL(document.referrer).hostname:"direto")).slice(0,120);}catch(e){}
+  function reg(botao,aba){
+    try{fetch(URL_,{method:"POST",keepalive:true,headers:{apikey:KEY,"Content-Type":"application/json",Prefer:"return=minimal"},
+      body:JSON.stringify({botao:String(botao).slice(0,60),aba:String(aba||"").slice(0,30),origem:origem})}).catch(function(){});}catch(e){}
+  }
+  reg("_visita","home");
+  document.addEventListener("click",function(e){
+    var b=e.target.closest&&e.target.closest(".btn,[data-go]");if(!b||b.classList.contains("back"))return;
+    var s=b.closest(".screen"),nome=(b.querySelector("b")||b).textContent.trim();
+    reg(nome,s?s.id:"");
+  },true);
+})();
 </script>
 </body>
 </html>
