@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Comunidade Skull</title>
+<meta name="claude:search" content="Página de vendas da Comunidade Skull, o treino online de calistenia do Método Skull, com ciclos mensais, programas inclusos, depoimentos de alunos e a oferta anual. Visual escuro com laranja e roxo, títulos grandes e botão de inscrição. Parece uma landing page de lançamento de infoproduto de treino.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#0A0A0A;--g1:#1A1A1A;--g2:#252525;--ink:#F5F5F0;--mut:#A8A8A0;--or:#FF5E00;--pu:#7B4FD4}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'DM Sans',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;line-height:1.02;margin:0 0 .4em;letter-spacing:.5px}
+h1{font-size:clamp(48px,11vw,96px)}
+h2{font-size:clamp(36px,7vw,56px)}
+h3{font-size:28px}
+p{margin:0 0 1em}
+section{padding:64px 20px}
+.w{max-width:1040px;margin:0 auto}
+.n{max-width:680px}
+.mut{color:var(--mut)}
+.or{color:var(--or)}
+.btn{display:inline-block;background:var(--or);color:#0A0A0A;font-weight:700;font-size:18px;text-decoration:none;padding:18px 32px;border-radius:8px;min-height:44px}
+.btn:hover{filter:brightness(1.1)}
+.btn:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.hero{background:radial-gradient(120% 90% at 85% 0%,rgba(123,79,212,.55),transparent 60%),var(--bg);padding-top:72px}
+.hero .brand{display:block;width:150px;height:auto;margin-bottom:32px}
+.endlogo{display:block;width:170px;height:auto;margin:0 auto 12px}
+.hero p.lead{font-size:20px;max-width:600px}
+.proof{display:flex;flex-wrap:wrap;gap:28px;margin:28px 0 32px}
+.proof b{display:block;font-family:'Bebas Neue',sans-serif;font-size:44px;font-weight:400;color:var(--or);line-height:1}
+.proof span{font-size:14px;color:var(--mut)}
+.video{aspect-ratio:16/9;background:var(--g1);border-radius:12px;display:grid;place-items:center;text-align:center;margin-top:40px}
+.todo{border:2px dashed var(--or);border-radius:12px;padding:20px;color:var(--or);font-size:15px;background:rgba(255,94,0,.06)}
+.todo b{display:block;margin-bottom:4px}
+.band{background:var(--g1)}
+.pu{background:var(--pu)}
+.pu .mut{color:#E4DDF5}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px;margin-top:28px}
+.card{background:var(--g2);border-radius:12px;padding:24px}
+.band .card{background:var(--bg)}
+.card h3{color:var(--or)}
+.list{list-style:none;padding:0;margin:20px 0 0}
+.list li{padding:14px 0 14px 36px;border-bottom:1px solid var(--g2);position:relative}
+.list li::before{content:"";position:absolute;left:0;top:20px;width:18px;height:18px;border-radius:50%;background:var(--or)}
+.steps{counter-reset:s;display:grid;gap:12px;margin-top:28px}
+.step{display:grid;grid-template-columns:56px 1fr;gap:16px;align-items:start;background:var(--g2);border-radius:12px;padding:20px}
+.step::before{counter-increment:s;content:counter(s);font-family:'Bebas Neue',sans-serif;font-size:44px;line-height:1;color:var(--or)}
+.mods{display:grid;gap:10px;margin-top:28px}
+.mod{display:flex;justify-content:space-between;gap:16px;align-items:baseline;background:var(--g2);border-radius:10px;padding:18px 20px;flex-wrap:wrap}
+.mod b{font-size:18px}
+.mod small{display:block;color:var(--mut);font-size:15px;font-weight:400;margin-top:2px}
+.mod .v{color:var(--mut);white-space:nowrap;text-decoration:line-through;text-decoration-thickness:1px}
+.tot{text-align:right;margin-top:14px;font-size:18px}
+.tot s{color:var(--mut);text-decoration-thickness:1px}
+.quote{background:var(--g2);border-radius:12px;padding:24px;border-top:4px solid var(--pu)}
+.quote p{font-size:18px}
+.quote cite{font-style:normal;font-weight:700;color:var(--or)}
+.stars{color:#F5B301;font-size:20px;letter-spacing:3px;margin-bottom:4px}
+.res{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:12px;display:block}
+.fig{margin:0;align-self:start}
+.fig figcaption{font-weight:700;color:var(--ink);margin-top:8px}
+.final p.q{font-style:italic}
+.bio{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:40px;align-items:center}
+.bio img{width:100%;height:auto;border-radius:12px;display:block}
+@media(max-width:700px){.bio{grid-template-columns:1fr}.bio img{max-width:360px}}
+.note{font-size:15px;color:var(--mut);margin:14px 0 0}
+.photo{aspect-ratio:4/5;background:var(--g1);border-radius:12px;display:grid;place-items:center;text-align:center;padding:16px}
+.price{background:var(--bg);border:2px solid var(--or);border-radius:16px;padding:32px;text-align:center;max-width:520px;margin:28px auto 0}
+.price .big{font-family:'Bebas Neue',sans-serif;font-size:clamp(64px,16vw,104px);line-height:1;color:var(--or)}
+.price .alt{font-size:20px;margin:6px 0 20px}
+.cal{display:grid;gap:10px;margin-top:28px}
+.months{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:12px;margin-top:28px}
+.mo{background:var(--g2);border-radius:12px;padding:20px}
+.mo b{display:block;font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:28px;color:var(--or);line-height:1.1}
+.mo small{display:block;color:var(--mut);font-size:14px;margin-bottom:8px}
+.mo ul{margin:0;padding-left:18px}
+.mo li{margin:2px 0}
+.cal .row{display:grid;grid-template-columns:120px 1fr;gap:16px;background:var(--g2);border-radius:10px;padding:16px 20px}
+.cal .row b{color:var(--or)}
+details{background:var(--g2);border-radius:10px;padding:18px 20px;margin-top:10px}
+summary{cursor:pointer;font-weight:700;font-size:18px;min-height:28px}
+details p{margin:12px 0 0;color:var(--mut)}
+.final{text-align:center;background:radial-gradient(100% 120% at 50% 100%,rgba(123,79,212,.5),transparent 60%),var(--bg)}
+footer{padding:32px 20px;text-align:center;color:var(--mut);font-size:14px}
+@media(max-width:600px){section{padding:48px 18px}.cal .row{grid-template-columns:1fr;gap:2px}.step{grid-template-columns:40px 1fr}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<section class="hero">
+  <div class="w">
+    <img class="brand" src="img/logo-skull.png" alt="Skull Calistenia">
+    <h1>Comunidade Skull</h1>
+    <p class="lead">O CT online do Método Skull. Você treina calistenia com a gente o ano inteiro, de casa, do parque ou de onde estiver, com um ciclo novo por mês e a turma junto.</p>
+    <div class="proof">
+      <div><b>+10 anos</b><span>de método</span></div>
+      <div><b>+1.000</b><span>alunos entre CT e digital</span></div>
+    </div>
+    <a class="btn" href="#oferta">Quero entrar na Comunidade</a>
+    <!-- Vídeo da aula 7: entra aqui quando o link do YouTube chegar -->
+  </div>
+</section>
+
+<section>
+  <div class="w n">
+    <h2>Você não precisa ser forte para começar</h2>
+    <p>Precisa de um método que se adapte ao seu corpo de hoje. A Comunidade é para você que:</p>
+    <ul class="list">
+      <li>quer mudar o corpo e a disposição, mas não se encaixou na rotina da academia;</li>
+      <li>tem pouco tempo no dia e quer treino curto, que funcione;</li>
+      <li>quer treinar no seu ritmo, com segurança e progressão;</li>
+      <li>quer aprender os movimentos da calistenia, da primeira barra à parada de mão, muscle-up ou até mesmo o front lever;</li>
+      <li>treina melhor quando tem uma turma e alguém puxando junto.</li>
+    </ul>
+  </div>
+</section>
+
+<section class="band">
+  <div class="w">
+    <h2>Funciona como o CT, só que online</h2>
+    <p class="mut n">Todo mês a Comunidade faz um ciclo de treino com começo, meio e fim. Você sabe o que fazer em cada dia e treina junto com a turma.</p>
+    <div class="grid">
+      <div class="card"><h3>Segunda</h3><p>O comando da semana: o que todo mundo vai treinar.</p></div>
+      <div class="card"><h3>Quarta</h3><p>Tutorial exclusivo de técnica, do básico ao avançado.</p></div>
+      <div class="card"><h3>Sexta</h3><p>Check-in com vídeo: você mostra o seu treino para a turma.</p></div>
+      <div class="card"><h3>Todo mês</h3><p>Live de orientação comigo na primeira segunda-feira do mês, às 20h, com dúvidas na hora e correção de execução.</p></div>
+    </div>
+    <div class="grid">
+      <div class="card"><h3>Grupos no WhatsApp</h3><p>Um grupo de avisos, para você não perder nada, e um grupo de conversa com a turma.</p></div>
+      <div class="card"><h3>Com a Fernanda</h3><p>Ela recebe você, acompanha o grupo e conduz encontros de alongamento, mobilidade, meditação e desenvolvimento pessoal.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="w">
+    <h2>O Método Skull</h2>
+    <p class="mut n">Cinco modalidades integradas num treino só. O corpo inteiro trabalha junto em cada sessão.</p>
+    <div class="grid">
+      <div class="card"><h3>Calistenia</h3><p>Força relativa e consciência corporal.</p></div>
+      <div class="card"><h3>Pilates</h3><p>Core forte e estabilidade.</p></div>
+      <div class="card"><h3>Yoga</h3><p>Mobilidade, concentração e flexibilidade.</p></div>
+      <div class="card"><h3>Funcional</h3><p>Resistência e condicionamento cardiovascular.</p></div>
+      <div class="card"><h3>Musculação sem máquinas</h3><p>Fortalecimento pontual e complementar.</p></div>
+    </div>
+    <h3 style="margin-top:48px">Sua jornada dentro da Comunidade</h3>
+    <div class="steps">
+      <div class="step"><p><b>Você começa do zero, com segurança.</b> Os primeiros treinos foram feitos para o seu corpo de hoje, sem exigir força prévia.</p></div>
+      <div class="step"><p><b>Você sente a diferença nas primeiras semanas.</b> Mais disposição, mais energia, sono melhor e os primeiros sinais de força.</p></div>
+      <div class="step"><p><b>Você desenvolve força de verdade.</b> Equilíbrio, mobilidade, coordenação e resistência que aparecem no seu dia a dia.</p></div>
+      <div class="step"><p><b>Você conquista o corpo forte e definido.</b> Como consequência natural de um corpo treinado de forma completa.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band">
+  <div class="w">
+    <h2>Tudo o que entra com você</h2>
+    <p class="mut n">Todos os programas do Método Skull ficam dentro da Comunidade, num lugar só.</p>
+    <div class="mods" id="mods"></div>
+    <div class="tot">Separados: <s id="tot"></s></div>
+  </div>
+</section>
+
+<section>
+  <div class="w">
+    <h2>O que vem em 2027</h2>
+    <p class="mut n">Quem está na Comunidade já sabe o que vem. Todo mês tem um ciclo de treino novo.</p>
+    <div class="months" id="months"></div>
+    <p class="note">Todo mês: live de orientação na primeira segunda-feira, às 20h.</p>
+  </div>
+</section>
+
+<section class="pu">
+  <div class="w">
+    <h2>Quem já treina com a gente</h2>
+    <div class="grid" id="quotes"></div>
+    <div class="grid">
+      <figure class="fig"><img class="res" src="img/alex.webp" alt="Alex antes e depois"><figcaption>Alex</figcaption></figure>
+      <figure class="fig"><img class="res" src="img/rafael.webp" alt="Rafael antes e depois"><figcaption>Rafael</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="w bio">
+    <img src="img/felipe.webp" alt="Felipe Peloggia no CT Skull">
+    <div>
+    <h2>Eu sou o Felipe Peloggia</h2>
+    <p>Sou o Felipe Peloggia, educador físico e criador do Método Skull. Há mais de 10 anos ensino calistenia para gente comum, de quem nunca fez uma flexão a quem quer a parada de mão.</p>
+    <p>Mais de 1.000 alunos já treinaram comigo, entre o CT Skull e o digital. Na Comunidade, eu conduzo o seu treino todo mês, onde você estiver.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="oferta">
+  <div class="w" style="text-align:center">
+    <h2>Entre para a Comunidade Skull</h2>
+    <p class="mut">Assinatura anual com acesso a todos os programas, ciclos, lives, oficinas e grupos. As aulas da Comunidade começam em 22/12.</p>
+    <div class="price">
+      <div class="mut">Plano anual</div>
+      <div class="big">12x R$ 41,06</div>
+      <div class="alt">ou R$ 397 à vista</div>
+      <p class="mut">À vista, dá cerca de R$ 1,09 por dia.</p>
+      <a class="btn" href="https://pay.hotmart.com/U109087184L?bid=1797797423597">Quero o plano anual</a>
+      <p class="note">A assinatura renova automaticamente a cada 12 meses.</p>
+    </div>
+    <h3 style="margin-top:40px">Garantia de 15 dias</h3>
+    <p class="n" style="margin:0 auto">Comece a treinar. Se em 15 dias você não sentir melhora, pede o reembolso e recebe todo o valor de volta.</p>
+  </div>
+</section>
+
+<section>
+  <div class="w n">
+    <h2>Perguntas frequentes</h2>
+    <div id="faq"></div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="w">
+    <h2>Sua maior força vem de dentro</h2>
+    <p class="mut n q" style="margin:0 auto 28px">Eu fiz tudo o que estava ao meu alcance para entregar um método que funciona. A sua parte é começar. Te espero do outro lado.</p>
+    <a class="btn" href="https://pay.hotmart.com/U109087184L?bid=1797797423597">Quero entrar na Comunidade</a>
+  </div>
+</section>
+
+<footer><img class="endlogo" src="img/logo-skull.png" alt="Skull Calistenia">Taubaté, SP</footer>
+
+<script>
+{
+  const mods=[
+    ["Ciclos mensais do Método Skull","Um ciclo de treino por mês, do básico ao intermediário-avançado, com as rotinas do Shape 5X.",497],
+    ["Desafio 21 Dias","O ponto de partida para sair do zero.",67],
+    ["Protocolo Joelhos de Aço","Para quem tem dor ou histórico de lesão no joelho: alivia, fortalece e prepara para treinar.",67],
+    ["Oficina de Handstand","O passo a passo até a parada de mão.",97],
+    ["Projeto 60","60 dias de foco e resultado, em turma.",297],
+    ["Oficinas de movimento","Pelo menos 6 oficinas no ano: muscle-up, primeira barra, front lever e outras. R$ 97 cada.",582],
+    ["Encontros com a Fernanda","Pelo menos 6 encontros ao vivo de alongamento, mobilidade, meditação e desenvolvimento pessoal. R$ 97 cada.",582]
+  ];
+  const months=[
+    ["Dezembro","20/12 a 10/01",["Ciclo Base: as aulas da Semana de Calistenia","Teste Skull de entrada","Desafio Não Zera nas Festas (24/12 a 03/01)"]],
+    ["Janeiro","11 a 31/01",["Desafio 21 Dias, todo mundo junto"]],
+    ["Fevereiro","",["Ciclo de força de barra","Desafio Primeira Barra","Oficina de Muscle-up, ao vivo em 27/02"]],
+    ["Março","01/03 a 29/04",["Projeto 60, primeira turma"]],
+    ["Abril","",["Ombro e equilíbrio, dentro do Projeto 60","Teste Skull no fim do Projeto 60","Oficina de Handstand, ao vivo em 24/04"]],
+    ["Maio","",["Joelhos de Aço: mobilidade e articulações","Desafio 30 Dias de Mobilidade"]],
+    ["Junho","",["Core e postura","Desafio Prancha Progressiva","Nova oficina de movimento, ao vivo em 26/06"]],
+    ["Julho","05 a 25/07",["Desafio 21 Dias, edição de férias","Teste Skull"]],
+    ["Agosto","",["Força de empurrar: flexão e paralelas","Desafio Flexão Completa","Nova oficina de movimento, ao vivo em 28/08"]],
+    ["Setembro","",["Pernas e potência","Desafio Escada de Agachamento"]],
+    ["Outubro e novembro","04/10 a 04/12",["Projeto 60, segunda turma","Teste Skull no fim, em 04/12"]],
+    ["Dezembro","",["Semana de Calistenia 2027","Retrospectiva do ano"]]
+  ];
+  document.getElementById("months").innerHTML=months.map(([m,d,l])=>`<div class="mo"><b>${m}</b><small>${d||"&nbsp;"}</small><ul>${l.map(x=>`<li>${x}</li>`).join("")}</ul></div>`).join("");
+  const brl=v=>"R$ "+v.toLocaleString("pt-BR");
+  document.getElementById("mods").innerHTML=mods.map(([t,d,v])=>`<div class="mod"><div><b>${t}</b><small>${d}</small></div><span class="v">${brl(v)}</span></div>`).join("");
+  document.getElementById("tot").textContent=brl(mods.reduce((a,m)=>a+m[2],0))+" ou mais";
+
+  const quotes=[
+    ["Houve uma metamorfose de um antigo e um novo Carlos. Roupas que só em sonho eu voltaria a vestir, voltei a usar. E ainda estou puxando toda a família a se movimentar.","Carlos"],
+    ["A silhueta do corpo já melhorou bastante. Estou mais forte, mais resistente. Fui andar a cavalo por 4 horas sob o sol e a recuperação foi muito rápida. Minha confiança melhorou significativamente.","Ailton"],
+    ["Esse desafio é excelente. Começa com um instrutor nota 1000 em atenção, disponibilidade e simpatia.","Bárbara"],
+    ["Quero agradecer muito ao Felipe Peloggia e a toda equipe da Skull Calistenia pela excelente metodologia. Fiquei muito satisfeito com minha evolução no decorrer desse ano.","Cleber"]
+  ];
+  document.getElementById("quotes").innerHTML=quotes.map(([q,n])=>`<div class="quote"><p>“${q}”</p><div class="stars" aria-label="5 estrelas">★★★★★</div><cite>${n}</cite></div>`).join("");
+
+  const faq=[
+    ["Nunca treinei. Consigo acompanhar?","Sim. Os primeiros treinos foram feitos para quem está começando do zero, com progressões para cada nível."],
+    ["Preciso de equipamento?","Não. Você treina com o peso do corpo e aprende a adaptar com o que tem em casa: cadeira, vassoura, chão. Uma barra ajuda, mas não é obrigatória para começar."],
+    ["Tenho dor no joelho. Posso entrar?","O Protocolo Joelhos de Aço foi feito para isso: prepara o seu corpo para treinar com segurança. Se você está em tratamento, converse com o seu médico antes."],
+    ["Onde ficam as aulas?","Na área de membros, com acesso pelo celular ou computador, e os avisos chegam pelo grupo do WhatsApp."],
+    ["Quando começam as aulas?","As aulas da Comunidade começam em 22/12. Alguns programas já ficam disponíveis assim que você entra."],
+    ["A assinatura renova sozinha?","Sim. A assinatura é anual e renova automaticamente a cada 12 meses."],
+    ["E se eu não gostar?","Você tem 15 dias de garantia. Se não sentir melhora, devolvemos todo o valor."]
+  ];
+  document.getElementById("faq").innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join("");
+}
+</script>
+</body>
+</html>
