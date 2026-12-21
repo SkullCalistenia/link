@@ -29,6 +29,11 @@ h2{font-family:'Bebas Neue',sans-serif;font-size:30px;letter-spacing:1.5px;text-
 .btn.main small{color:#2a1200}.btn.main::after{color:#0A0A0A}
 .tag{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--or);font-weight:700;margin-bottom:4px;display:block}
 .btn.main .tag{color:#0A0A0A}
+.btn.hero{background:linear-gradient(135deg,#FF5E00,#ff8a3d);border:2px solid #FF5E00;color:#0A0A0A;padding:22px 20px;box-shadow:0 0 0 4px rgba(255,94,0,.18),0 10px 30px rgba(255,94,0,.25)}
+.btn.hero b{font-family:'Bebas Neue',sans-serif;font-size:30px;letter-spacing:1px;font-weight:400;line-height:1}
+.btn.hero small{color:#2a1200;font-size:14px}
+.btn.hero .tag{color:#0A0A0A}.btn.hero::after{color:#0A0A0A;font-size:24px}
+.btn.hero .price{display:inline-block;margin-top:10px;background:#0A0A0A;color:#F5F0EB;border-radius:999px;padding:5px 12px;font-size:13px;font-weight:700}
 .back{background:none;border:0;color:var(--mut);font:inherit;font-size:14px;cursor:pointer;padding:6px 0;text-align:left;margin-bottom:2px}
 .div{text-align:center;color:var(--mut);font-size:11px;letter-spacing:3px;text-transform:uppercase;margin:6px 0 0}
 footer{margin-top:auto;padding-top:34px;text-align:center;color:var(--mut);font-size:12px;line-height:1.7}
@@ -46,8 +51,9 @@ footer a{color:var(--tx);text-decoration:none;font-weight:700}
   <section class="screen on" id="home">
     <h2>Como podemos te ajudar?</h2>
     <p class="lead">Escolha o que combina com você.</p>
-    <a class="btn main" href="https://primeira-semana-skull.vercel.app/?utm_source=instagram&utm_medium=bio&utm_campaign=semana1_bio" target="_blank" rel="noopener"><span class="tag">R$ 37</span><b>Sua Primeira Semana de Calistenia</b><small>7 treinos em casa, de 20 minutos, sem equipamento. Comece hoje.</small></a>
-    <button class="btn main" data-go="treinar"><span class="tag">Para você</span><b>Quero treinar</b><small>Descubra o treino ideal ou veja direto as opções.</small></button>
+    <a class="btn hero" href="comunidade/?utm_source=instagram&utm_medium=bio&utm_campaign=comunidade_bio"><span class="tag">★ Todos os programas · 2027 completo</span><b>Comunidade Skull</b><small>Treine com o Felipe o ano todo: Projeto 60, Desafio 21, Handstand e muito mais, com programação mês a mês e live mensal.</small><span class="price">12x R$ 41,06 · ou R$ 397</span></a>
+    <a class="btn main" href="aulas/?utm_source=instagram&utm_medium=bio&utm_campaign=semana1_bio"><span class="tag">Grátis</span><b>Sua Primeira Semana de Calistenia</b><small>7 aulas em casa, sem equipamento. Comece hoje.</small></a>
+    <button class="btn" data-go="treinar"><span class="tag">Para você</span><b>Quero treinar</b><small>Descubra o treino ideal ou veja direto as opções.</small></button>
     <button class="btn" data-go="pro"><b>Sou profissional em Educação Física / Fisioterapia</b><small>Material e formação para quem trabalha com movimento.</small></button>
     <a class="btn" id="lnkGrupo" target="_blank" rel="noopener"><b>Quero entrar no grupo do WhatsApp</b><small>Descontos em produtos de treino e dicas de calistenia.</small></a>
   </section>
@@ -65,6 +71,7 @@ footer a{color:var(--tx);text-decoration:none;font-weight:700}
   <section class="screen" id="treinar">
     <button class="back" data-go="home">← Voltar</button>
     <h2>Quero treinar</h2>
+    <a class="btn hero" href="comunidade/?utm_source=instagram&utm_medium=bio&utm_campaign=comunidade_bio_treinar"><span class="tag">★ Mais completo</span><b>Comunidade Skull</b><small>Todos os programas em um só lugar, com a programação de 2027.</small><span class="price">12x R$ 41,06 · ou R$ 397</span></a>
     <a class="btn main" id="lnkQuiz" target="_blank" rel="noopener"><span class="tag">Comece por aqui</span><b>Descobrir meu treino ideal</b><small>Um quiz rápido que indica o melhor caminho para o seu momento.</small></a>
     <div class="div">ou escolha direto</div>
     <a class="btn" href="https://desafio21-skull.vercel.app/?utm_source=instagram&utm_medium=bio&utm_campaign=d21_bio" target="_blank" rel="noopener"><span class="tag">D21</span><b>Desafio de 21 Dias</b><small>Para quem está começando: treine em casa, sem equipamento.</small></a>
