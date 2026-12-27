@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Boas-vindas à Comunidade Skull · Por onde começar</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A0A0A">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0A0A0A;--card:#141414;--line:#262626;--tx:#F5F0EB;--mut:#9a948d;--or:#FF5E00}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{background:var(--bg);color:var(--tx);font-family:'DM Sans',system-ui,sans-serif;line-height:1.5}
+.w{max-width:620px;margin:0 auto;padding:36px 18px 40px}
+.logo{font-family:'Bebas Neue',sans-serif;font-size:44px;letter-spacing:5px;line-height:1;text-align:center}
+.logo span{color:var(--or)}
+.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--or);font-weight:700;text-align:center;margin-top:22px}
+h1{font-family:'Bebas Neue',sans-serif;font-size:44px;letter-spacing:1px;line-height:1.05;text-align:center;margin-top:6px}
+.sub{color:var(--mut);text-align:center;margin:10px auto 0;max-width:46ch}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 20px;margin-top:26px}
+.q-meta{font-size:12px;color:var(--mut);letter-spacing:1px}
+.q-bar{height:4px;background:var(--line);border-radius:4px;margin:8px 0 18px;overflow:hidden}
+.q-bar i{display:block;height:100%;background:var(--or);transition:width .25s}
+.q-title{font-size:19px;font-weight:700;line-height:1.35}
+.q-help{color:var(--mut);font-size:14px;margin-top:6px}
+.opts{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.opt{background:#0f0f0f;border:1px solid var(--line);border-radius:12px;color:var(--tx);font:inherit;font-size:15px;text-align:left;padding:14px 16px;cursor:pointer}
+.opt:hover,.opt:focus-visible{border-color:var(--or);outline:none}
+.q-back{background:none;border:0;color:var(--mut);font:inherit;font-size:14px;cursor:pointer;margin-top:14px}
+.res-tag{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--or);font-weight:700}
+.res h2{font-family:'Bebas Neue',sans-serif;font-size:36px;letter-spacing:1px;line-height:1.05;margin-top:4px}
+.why{color:var(--mut);margin-top:8px}
+.path{list-style:none;margin-top:18px;border-left:2px solid var(--or);padding-left:16px;display:flex;flex-direction:column;gap:14px}
+.path li b{display:block;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--or)}
+.note{background:#1d1208;border:1px solid #4a2408;border-radius:12px;padding:12px 14px;font-size:14px;margin-top:16px}
+.actions{display:flex;flex-direction:column;gap:10px;margin-top:20px}
+.btn{display:block;text-align:center;text-decoration:none;font:inherit;font-weight:700;border-radius:12px;padding:14px 16px;cursor:pointer;border:1px solid var(--or);background:var(--or);color:#0A0A0A}
+.btn.ghost{background:none;color:var(--tx);border-color:var(--line)}
+h3{font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:1px;margin-top:38px;text-align:center}
+.lead{color:var(--mut);text-align:center;font-size:14px;margin-top:4px}
+.cal{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:16px}
+.mo{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.mo.now{border-color:var(--or)}
+.mo b{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:1px}
+.mo small{display:block;color:var(--or);font-size:12px;font-weight:700;min-height:16px}
+.mo ul{margin:8px 0 0 16px;font-size:13.5px;color:#d9d3cc}
+.rule{color:var(--mut);font-size:13.5px;text-align:center;margin-top:14px}
+footer{text-align:center;color:var(--mut);font-size:12px;margin-top:40px;line-height:1.7}
+footer a{color:var(--tx);font-weight:700;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="w">
+  <div class="logo">SKULL<span>.</span></div>
+  <p class="eyebrow">Boas-vindas à Comunidade</p>
+  <h1>Por onde eu começo?</h1>
+  <p class="sub">Você agora faz parte da turma. Responda 5 perguntas rápidas e veja exatamente o que fazer agora e nos próximos meses dentro da programação de 2027.</p>
+
+  <div class="card" id="quiz" aria-live="polite"></div>
+
+  <h3>A programação de 2027</h3>
+  <p class="lead">Todo mundo junto, um ciclo por mês. O mês em destaque é o de agora.</p>
+  <div class="cal" id="cal"></div>
+  <p class="rule">Live de orientação toda primeira segunda-feira do mês, às 20h. Os avisos chegam pelo grupo do WhatsApp.</p>
+
+  <footer>
+    Dúvidas? <a href="https://wa.me/5512996830182?text=Ol%C3%A1!%20Entrei%20na%20Comunidade%20Skull%20e%20tenho%20uma%20d%C3%BAvida." target="_blank" rel="noopener">Fale com a gente no WhatsApp</a><br>
+    Conteúdo educativo, que não substitui avaliação individual. Em caso de dor ou lesão, consulte um profissional antes de treinar.<br>
+    Skull Calistenia CT · Taubaté/SP
+  </footer>
+</div>
+
+<script>
+(function(){
+  /* ====== Programação 2027 (a mesma da página de vendas) ====== */
+  var MESES=[
+    ["Dezembro","20/12 a 10/01",["Ciclo Base: as aulas da Semana de Calistenia","Teste Skull de entrada","Desafio Não Zera nas Festas (24/12 a 03/01)"],[12]],
+    ["Janeiro","11 a 31/01",["Desafio 21 Dias, todo mundo junto"],[1]],
+    ["Fevereiro","",["Ciclo de força de barra","Desafio Primeira Barra","Oficina de Muscle-up, ao vivo em 27/02"],[2]],
+    ["Março","01/03 a 29/04",["Projeto 60, primeira turma"],[3]],
+    ["Abril","",["Ombro e equilíbrio, dentro do Projeto 60","Teste Skull no fim do Projeto 60","Oficina de Handstand, ao vivo em 24/04"],[4]],
+    ["Maio","",["Joelhos de Aço: mobilidade e articulações","Desafio 30 Dias de Mobilidade"],[5]],
+    ["Junho","",["Core e postura","Desafio Prancha Progressiva","Nova oficina de movimento, ao vivo em 26/06"],[6]],
+    ["Julho","05 a 25/07",["Desafio 21 Dias, edição de férias","Teste Skull"],[7]],
+    ["Agosto","",["Força de empurrar: flexão e paralelas","Desafio Flexão Completa","Nova oficina de movimento, ao vivo em 28/08"],[8]],
+    ["Setembro","",["Pernas e potência","Desafio Escada de Agachamento"],[9]],
+    ["Outubro e novembro","04/10 a 04/12",["Projeto 60, segunda turma","Teste Skull no fim, em 04/12"],[10,11]]
+  ];
+  var mesAtual=new Date().getMonth()+1;
+  var cal=document.getElementById('cal');
+  MESES.forEach(function(m){
+    var d=document.createElement('div'); d.className='mo'+(m[3].indexOf(mesAtual)>-1?' now':'');
+    var b=document.createElement('b'); b.textContent=m[0]; d.appendChild(b);
+    var s=document.createElement('small'); s.textContent=m[1]; d.appendChild(s);
+    var ul=document.createElement('ul'); m[2].forEach(function(x){var li=document.createElement('li'); li.textContent=x; ul.appendChild(li);}); d.appendChild(ul);
+    cal.appendChild(d);
+  });
+
+  /* ====== Quiz ====== */
+  var Q=[
+    {k:'dor',t:'Hoje você sente alguma dor ou tem lesão que atrapalha o movimento?',h:'Ombro, punho, joelho, lombar... qualquer coisa que doa ao treinar.',o:[['nao','Não, estou bem'],['joelho','Sim, no joelho'],['outra','Sim, em outro lugar']]},
+    {k:'flex',t:'Quantas flexões no chão você faz hoje, com o corpo reto?',h:'Seja sincero. Joelho no chão não conta.',o:[['0','Nenhuma'],['1','De 1 a 9'],['10','10 ou mais']]},
+    {k:'barra',t:'E na barra fixa, quantas você faz?',o:[['0','Nenhuma'],['1','De 1 a 4'],['5','5 ou mais']]},
+    {k:'obj',t:'Qual é o seu principal objetivo agora?',o:[['habito','Criar o hábito e ter mais disposição'],['corpo','Ganhar massa e perder gordura'],['skill','Aprender movimentos, como parada de mão e muscle-up']]},
+    {k:'dias',t:'Quantos dias por semana você consegue treinar?',o:[['2','2 ou 3 dias'],['4','4 dias'],['5','5 dias ou mais']]}
+  ];
+  var R={
+    saude:{tag:'Antes de tudo',h:'Cuide da dor primeiro',why:'Com dor ou lesão, o primeiro passo é ser avaliado por um médico ou fisioterapeuta. Seu acesso à Comunidade continua valendo enquanto isso.',path:[['Agora','Procure um profissional de saúde e conte o que você sente.'],['Com a liberação','Comece pelo Ciclo Base, as aulas da Semana de Calistenia, no seu ritmo.'],['Depois','Volte aqui e refaça o quiz para ver o seu caminho.']],note:'Não treine com dor aguda. Dor que piora com o movimento é sinal para parar.'},
+    joelho:{tag:'Seu ponto de partida',h:'Joelhos de Aço primeiro',why:'O Protocolo Joelhos de Aço, que já está na sua área de membros, foi feito para quem tem dor ou histórico de lesão no joelho: alivia, fortalece e prepara para treinar.',path:[['Antes','Se a dor é forte ou recente, passe por um médico ou fisioterapeuta.'],['Agora','Faça o Protocolo Joelhos de Aço, com 8 semanas de progressão.'],['Em paralelo','Siga o Ciclo Base para o tronco e os braços, sem forçar as pernas.'],['Em maio','Todo mundo faz o ciclo de mobilidade e articulações. É a sua hora de consolidar.']],note:'Não treine com dor aguda. Dor que piora com o movimento é sinal para parar.'},
+    base:{tag:'Seu ponto de partida',h:'Ciclo Base, depois Desafio 21',why:'Você está construindo a base. É o que deixa todo o resto mais fácil e seguro, e é exatamente por onde a turma começa.',path:[['Agora (até 10/01)','Faça as aulas do Ciclo Base, o Teste Skull de entrada e o Desafio Não Zera nas Festas.'],['11 a 31/01','Desafio 21 Dias com todo mundo junto.'],['Fevereiro','Ciclo de força de barra e Desafio Primeira Barra.'],['01/03','Projeto 60, primeira turma.']]},
+    barra:{tag:'Seu foco',h:'Força de barra',why:'Você já tem base de empurrar. O que falta é puxar: é a barra que destrava quase todos os movimentos da calistenia.',path:[['Agora (até 10/01)','Teste Skull de entrada e Desafio Não Zera nas Festas, para não parar.'],['11 a 31/01','Desafio 21 Dias para chegar inteiro em fevereiro.'],['Fevereiro','Ciclo de força de barra e Desafio Primeira Barra. É o seu mês.'],['01/03','Projeto 60, já com a barra em dia.']]},
+    p60:{tag:'Seu próximo nível',h:'Rumo ao Projeto 60',why:'Você tem base e tempo para treinar com intensidade. O Projeto 60 é o seu grande ciclo do semestre, e janeiro serve para chegar nele no ponto.',path:[['Agora (até 10/01)','Teste Skull de entrada para ter seus números de partida.'],['11 a 31/01','Desafio 21 Dias como preparação.'],['Fevereiro','Ciclo de força de barra para subir as repetições.'],['01/03 a 29/04','Projeto 60: 5 treinos por semana, com guia alimentar. Teste Skull no fim para comparar.']]},
+    skill:{tag:'Seu caminho',h:'Movimentos avançados',why:'Você já tem força para começar as habilidades. Faça o ciclo da turma para manter a base e use as oficinas para a técnica.',path:[['Agora','A Oficina de Handstand já está na sua área de membros: comece pelas etapas 1 e 2.'],['11 a 31/01','Desafio 21 Dias com a turma, para não perder a base.'],['Fevereiro','Ciclo de força de barra e Oficina de Muscle-up ao vivo em 27/02.'],['24/04','Oficina de Handstand ao vivo, para tirar dúvidas da sua técnica.']]}
+  };
+  function decide(a){
+    if(a.dor==='outra') return 'saude';
+    if(a.dor==='joelho') return 'joelho';
+    if(a.flex==='0' || a.obj==='habito') return 'base';
+    if(a.obj==='skill') return (a.flex==='10' && a.barra!=='0') ? 'skill' : 'barra';
+    if(a.obj==='corpo') return (a.dias==='5' && a.barra!=='0') ? 'p60' : (a.barra==='0' ? 'barra' : 'base');
+    return 'base';
+  }
+  function extra(r,a){
+    if(r==='barra'&&a.obj==='skill') return 'Para parada de mão e muscle-up, primeiro você precisa de pelo menos 10 flexões e algumas barras. Fevereiro é o mês certo para isso.';
+    if(r==='base'&&a.obj==='corpo') return 'Seu objetivo é o Projeto 60, que pede 5 treinos por semana. Use janeiro para criar o ritmo e entre na turma de março.';
+    return '';
+  }
+  var box=document.getElementById('quiz'), ans={}, i=0;
+  function el(tag,cls,txt){var e=document.createElement(tag); if(cls) e.className=cls; if(txt!=null) e.textContent=txt; return e;}
+  function render(){
+    box.innerHTML='';
+    if(i>=Q.length || (i===1 && ans.dor && ans.dor!=='nao')) return result();
+    var q=Q[i];
+    box.appendChild(el('div','q-meta','Pergunta '+(i+1)+' de '+Q.length));
+    var bar=el('div','q-bar'), fill=el('i'); fill.style.width=(i/Q.length*100)+'%'; bar.appendChild(fill); box.appendChild(bar);
+    box.appendChild(el('div','q-title',q.t));
+    if(q.h) box.appendChild(el('p','q-help',q.h));
+    var opts=el('div','opts');
+    q.o.forEach(function(o){var b=el('button','opt',o[1]); b.type='button'; b.onclick=function(){ans[q.k]=o[0]; i++; render();}; opts.appendChild(b);});
+    box.appendChild(opts);
+    if(i>0){var bk=el('button','q-back','← Voltar'); bk.type='button'; bk.onclick=function(){i--; delete ans[Q[i].k]; render();}; box.appendChild(bk);}
+  }
+  function result(){
+    var r=decide(ans), d=R[r], ex=extra(r,ans);
+    box.innerHTML='';
+    var bar=el('div','q-bar'), fill=el('i'); fill.style.width='100%'; bar.appendChild(fill); box.appendChild(bar);
+    var res=el('div','res');
+    res.appendChild(el('p','res-tag',d.tag)); res.appendChild(el('h2',null,d.h)); res.appendChild(el('p','why',d.why));
+    var ol=el('ol','path'); d.path.forEach(function(p){var li=el('li'); li.appendChild(el('b',null,p[0])); li.appendChild(document.createTextNode(p[1])); ol.appendChild(li);}); res.appendChild(ol);
+    if(ex) res.appendChild(el('p','note',ex));
+    if(d.note) res.appendChild(el('p','note',d.note));
+    var act=el('div','actions');
+    var wa=el('a','btn','Contar meu resultado no WhatsApp');
+    wa.href='https://wa.me/5512996830182?text='+encodeURIComponent('Olá! Entrei na Comunidade Skull e fiz o quiz. Meu caminho: '+d.h+'.'); wa.target='_blank'; wa.rel='noopener';
+    var redo=el('button','btn ghost','Refazer o quiz'); redo.type='button'; redo.onclick=function(){ans={}; i=0; render();};
+    act.appendChild(wa); act.appendChild(redo); res.appendChild(act);
+    box.appendChild(res);
+    try{fetch('https://mhdaqdatmkeqsbvnrigb.supabase.co/rest/v1/quiz_guia',{method:'POST',keepalive:true,headers:{apikey:'sb_publishable_uLAM_6Dnm-q48vDfEL_NhA_k9bwIdnk','Content-Type':'application/json',Prefer:'return=minimal'},body:JSON.stringify({email:null,resultado:'comunidade_'+r,respostas:ans,origem:'boas_vindas'})}).catch(function(){});}catch(e){}
+  }
+  render();
+})();
+</script>
+</body>
+</html>
