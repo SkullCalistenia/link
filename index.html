@@ -51,9 +51,9 @@ footer a{color:var(--tx);text-decoration:none;font-weight:700}
   <section class="screen on" id="home">
     <h2>Como podemos te ajudar?</h2>
     <p class="lead">Escolha o que combina com você.</p>
-    <a class="btn hero" href="comunidade/?utm_source=instagram&utm_medium=bio&utm_campaign=comunidade_bio"><span class="tag">★ Todos os programas · 2027 completo</span><b>Comunidade Skull</b><small>Treine com o Felipe o ano todo: Projeto 60, Desafio 21, Handstand e muito mais, com programação mês a mês e live mensal.</small><span class="price">12x R$ 41,06 · ou R$ 397</span></a>
+    <a class="btn hero" href="comunidade/?utm_source=instagram&utm_medium=bio&utm_campaign=comunidade_bio"><span class="tag">★ Todos os programas · 2027 completo</span><b>Comunidade Skull</b><small>Treine com o Felipe o ano todo: Projeto 60, Desafio 21, Handstand e muito mais, com programação mês a mês e live mensal.</small><span class="price">R$ 197</span></a>
     <a class="btn main" href="aulas/?utm_source=instagram&utm_medium=bio&utm_campaign=semana1_bio"><span class="tag">Grátis</span><b>Sua Primeira Semana de Calistenia</b><small>7 aulas em casa, sem equipamento. Comece hoje.</small></a>
-    <button class="btn" data-go="treinar"><span class="tag">Para você</span><b>Quero treinar</b><small>Descubra o treino ideal ou veja direto as opções.</small></button>
+    <button class="btn" data-go="treinar"><span class="tag">Para você</span><b>Quero treinar</b><small>Comunidade, oficina de Handstand e aula experimental no CT.</small></button>
     <button class="btn" data-go="pro"><b>Sou profissional em Educação Física / Fisioterapia</b><small>Material e formação para quem trabalha com movimento.</small></button>
     <a class="btn" id="lnkGrupo" target="_blank" rel="noopener"><b>Quero entrar no grupo do WhatsApp</b><small>Descontos em produtos de treino e dicas de calistenia.</small></a>
   </section>
@@ -71,12 +71,8 @@ footer a{color:var(--tx);text-decoration:none;font-weight:700}
   <section class="screen" id="treinar">
     <button class="back" data-go="home">← Voltar</button>
     <h2>Quero treinar</h2>
-    <a class="btn hero" href="comunidade/?utm_source=instagram&utm_medium=bio&utm_campaign=comunidade_bio_treinar"><span class="tag">★ Mais completo</span><b>Comunidade Skull</b><small>Todos os programas em um só lugar, com a programação de 2027.</small><span class="price">12x R$ 41,06 · ou R$ 397</span></a>
-    <a class="btn main" id="lnkQuiz" target="_blank" rel="noopener"><span class="tag">Comece por aqui</span><b>Descobrir meu treino ideal</b><small>Um quiz rápido que indica o melhor caminho para o seu momento.</small></a>
-    <div class="div">ou escolha direto</div>
-    <a class="btn" href="https://desafio21-skull.vercel.app/?utm_source=instagram&utm_medium=bio&utm_campaign=d21_bio" target="_blank" rel="noopener"><span class="tag">D21</span><b>Desafio de 21 Dias</b><small>Para quem está começando: treine em casa, sem equipamento.</small></a>
-    <a class="btn" href="https://projeto60-skull.vercel.app/?utm_source=instagram&utm_medium=bio&utm_campaign=p60_bio" target="_blank" rel="noopener"><span class="tag">P60</span><b>Projeto 60</b><small>2 meses de treino, 5x por semana, com guia alimentar.</small></a>
-    <a class="btn" href="https://handstand-skull.vercel.app/?utm_source=instagram&utm_medium=bio&utm_campaign=handstand_bio" target="_blank" rel="noopener"><span class="tag">Handstand</span><b>Curso de Handstand</b><small>6 etapas, do apoio na parede ao equilíbrio.</small></a>
+    <a class="btn hero" href="comunidade/?utm_source=instagram&utm_medium=bio&utm_campaign=comunidade_bio_treinar"><span class="tag">★ Mais completo</span><b>Comunidade Skull</b><small>Todos os programas em um só lugar, com a programação de 2027.</small><span class="price">R$ 197</span></a>
+    <a class="btn" href="https://handstand-skull.vercel.app/?utm_source=instagram&utm_medium=bio&utm_campaign=handstand_bio" target="_blank" rel="noopener"><span class="tag">R$ 67</span><b>Oficina de Handstand</b><small>6 etapas, do apoio na parede ao equilíbrio.</small></a>
     <a class="btn" href="https://calendly.com/skullcalistenia/aulaexperimental" target="_blank" rel="noopener"><span class="tag">Presencial</span><b>Aula experimental no CT</b><small>Agende sua aula em Taubaté/SP.</small></a>
   </section>
 
@@ -91,17 +87,15 @@ footer a{color:var(--tx);text-decoration:none;font-weight:700}
 const WA = "https://wa.me/5512996830182?text=";
 const L = {
   grupo:    "https://chat.whatsapp.com/HY2brcq2m5l3n8WzdLRzqm?s=cl&p=a&iam=2",
-  quiz:     "https://guia-skull.vercel.app/quiz?utm_source=bio_felipe",
   formacao: "https://formacaoskullespera.hotmart.app",
   cartilha: "https://cartilhaskulloficial.hotmart.app"
 };
 const fb = {
   grupo:    WA + encodeURIComponent("Olá! Quero entrar no grupo do WhatsApp da Skull com descontos e dicas de treino."),
-  quiz:     WA + encodeURIComponent("Olá! Vim pelo Instagram e quero ajuda para descobrir qual treino é ideal para mim."),
   formacao: WA + encodeURIComponent("Olá! Tenho interesse na formação profissional em Calistenia da Skull.")
 };
 const set=(id,k)=>document.getElementById(id).href=L[k]||fb[k]||"#";
-set("lnkGrupo","grupo");set("lnkQuiz","quiz");set("lnkFormacao","formacao");set("lnkCartilha","cartilha");
+set("lnkGrupo","grupo");set("lnkFormacao","formacao");set("lnkCartilha","cartilha");
 
 /* navegação entre telas */
 function go(id){
