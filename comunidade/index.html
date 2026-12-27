@@ -281,5 +281,14 @@ footer{padding:32px 20px;text-align:center;color:var(--mut);font-size:14px}
   document.getElementById("faq").innerHTML=faq.map(([q,a])=>`<details><summary>${q}</summary><p>${a}</p></details>`).join("");
 }
 </script>
+<script>
+/* Rastreio de origem das vendas: passa sck/src para o checkout da Hotmart */
+(function(){try{
+  var q=new URLSearchParams(location.search), s=q.get('sck')||q.get('src')||[q.get('utm_source'),q.get('utm_campaign')].filter(Boolean).join('_');
+  if(!s && document.referrer){var r=new URL(document.referrer); s=(r.hostname===location.hostname)?('site_'+(r.pathname.replace(/^\/link\/?/,'').split('/')[0]||'bio')):r.hostname.replace(/^www\./,'');}
+  s=(s||'direto').replace(/[^a-zA-Z0-9_.-]/g,'').slice(0,60)||'direto';
+  document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(function(a){var u=new URL(a.href); u.searchParams.set('sck','comunidade_'+s); u.searchParams.set('src',s); a.setAttribute('href',u.toString());});
+}catch(e){}})();
+</script>
 </body>
 </html>
