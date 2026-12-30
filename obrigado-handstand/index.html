@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Compra confirmada · Oficina de Handstand</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0A0A0A">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0A0A0A;--card:#141414;--line:#262626;--tx:#F5F0EB;--mut:#9a948d;--or:#FF5E00}
+*{box-sizing:border-box;margin:0;padding:0;-webkit-tap-highlight-color:transparent}
+body{background:var(--bg);color:var(--tx);font-family:'DM Sans',system-ui,sans-serif;line-height:1.5}
+.w{max-width:620px;margin:0 auto;padding:36px 18px 40px}
+.logo{font-family:'Bebas Neue',sans-serif;font-size:44px;letter-spacing:5px;line-height:1;text-align:center}
+.logo span{color:var(--or)}
+.eyebrow{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--or);font-weight:700;text-align:center;margin-top:22px}
+h1{font-family:'Bebas Neue',sans-serif;font-size:44px;letter-spacing:1px;line-height:1.05;text-align:center;margin-top:6px}
+.sub{color:var(--mut);text-align:center;margin:10px auto 0;max-width:46ch}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px 20px;margin-top:26px}
+.q-meta{font-size:12px;color:var(--mut);letter-spacing:1px}
+.q-bar{height:4px;background:var(--line);border-radius:4px;margin:8px 0 18px;overflow:hidden}
+.q-bar i{display:block;height:100%;background:var(--or);transition:width .25s}
+.q-title{font-size:19px;font-weight:700;line-height:1.35}
+.q-help{color:var(--mut);font-size:14px;margin-top:6px}
+.opts{display:flex;flex-direction:column;gap:10px;margin-top:16px}
+.opt{background:#0f0f0f;border:1px solid var(--line);border-radius:12px;color:var(--tx);font:inherit;font-size:15px;text-align:left;padding:14px 16px;cursor:pointer}
+.opt:hover,.opt:focus-visible{border-color:var(--or);outline:none}
+.q-back{background:none;border:0;color:var(--mut);font:inherit;font-size:14px;cursor:pointer;margin-top:14px}
+.res-tag{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--or);font-weight:700}
+.res h2{font-family:'Bebas Neue',sans-serif;font-size:36px;letter-spacing:1px;line-height:1.05;margin-top:4px}
+.why{color:var(--mut);margin-top:8px}
+.path{list-style:none;margin-top:18px;border-left:2px solid var(--or);padding-left:16px;display:flex;flex-direction:column;gap:14px}
+.path li b{display:block;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:var(--or)}
+.note{background:#1d1208;border:1px solid #4a2408;border-radius:12px;padding:12px 14px;font-size:14px;margin-top:16px}
+.actions{display:flex;flex-direction:column;gap:10px;margin-top:20px}
+.btn{display:block;text-align:center;text-decoration:none;font:inherit;font-weight:700;border-radius:12px;padding:14px 16px;cursor:pointer;border:1px solid var(--or);background:var(--or);color:#0A0A0A}
+.btn.ghost{background:none;color:var(--tx);border-color:var(--line)}
+h3{font-family:'Bebas Neue',sans-serif;font-size:28px;letter-spacing:1px;margin-top:38px;text-align:center}
+.lead{color:var(--mut);text-align:center;font-size:14px;margin-top:4px}
+.cal{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px;margin-top:16px}
+.mo{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px}
+.mo.now{border-color:var(--or)}
+.mo b{font-family:'Bebas Neue',sans-serif;font-size:22px;letter-spacing:1px}
+.mo small{display:block;color:var(--or);font-size:12px;font-weight:700;min-height:16px}
+.mo ul{margin:8px 0 0 16px;font-size:13.5px;color:#d9d3cc}
+.rule{color:var(--mut);font-size:13.5px;text-align:center;margin-top:14px}
+.ok{background:var(--card);border:1px solid var(--or);border-radius:16px;padding:22px 20px;margin-top:26px}
+.ok .tick{font-size:12px;letter-spacing:3px;text-transform:uppercase;color:var(--or);font-weight:700}
+.ok h2{font-family:'Bebas Neue',sans-serif;font-size:32px;letter-spacing:1px;margin-top:4px}
+.steps{list-style:none;counter-reset:s;margin-top:14px;display:flex;flex-direction:column;gap:14px}
+.steps li{counter-increment:s;position:relative;padding-left:40px}
+.steps li::before{content:counter(s);position:absolute;left:0;top:0;width:28px;height:28px;border-radius:50%;background:var(--or);color:#0A0A0A;font-weight:700;display:grid;place-items:center;font-size:14px}
+.steps li b{display:block}
+.steps li a{color:var(--or);font-weight:700}
+footer{text-align:center;color:var(--mut);font-size:12px;margin-top:40px;line-height:1.7}
+footer a{color:var(--tx);font-weight:700;text-decoration:none}
+
+.up{background:linear-gradient(180deg,#1d1208,#141414);border:1px solid var(--or);border-radius:16px;padding:24px 20px;margin-top:26px;text-align:center}
+.up .tag{font-size:11px;letter-spacing:3px;text-transform:uppercase;color:var(--or);font-weight:700}
+.up h2{font-family:'Bebas Neue',sans-serif;font-size:38px;letter-spacing:1px;line-height:1.05;margin-top:6px}
+.up .sub2{color:var(--mut);margin:8px auto 0;max-width:44ch;font-size:15px}
+.price{margin:18px 0 4px;display:flex;justify-content:center;align-items:baseline;gap:12px;flex-wrap:wrap}
+.price s{color:var(--mut);font-size:18px}
+.price b{font-family:'Bebas Neue',sans-serif;font-size:64px;line-height:1;letter-spacing:1px}
+.price em{font-style:normal;font-size:13px;font-weight:700;color:#0A0A0A;background:var(--or);border-radius:999px;padding:4px 10px}
+.inc{list-style:none;text-align:left;margin:18px auto 0;max-width:420px;display:flex;flex-direction:column;gap:10px;font-size:15px}
+.inc li{position:relative;padding-left:24px}
+.inc li::before{content:"";position:absolute;left:0;top:8px;width:9px;height:9px;border-radius:50%;background:var(--or)}
+.up .btn{margin-top:22px}
+.fine{color:var(--mut);font-size:12.5px;margin-top:12px}
+</style>
+</head>
+<body>
+<div class="w">
+  <div class="logo">SKULL<span>.</span></div>
+  <p class="eyebrow">Compra confirmada</p>
+  <h1>Você está dentro da Oficina de Handstand</h1>
+  <p class="sub">Parabéns por começar. Veja os próximos passos e uma oferta que só aparece aqui.</p>
+
+  <div class="ok">
+    <div class="tick">Seus próximos passos</div>
+    <ol class="steps">
+      <li><b>Procure o e-mail da Hotmart</b>Ele traz o seu acesso às aulas e chega no endereço cadastrado na compra. Não achou? Olhe também em Promoções e Spam.</li>
+      <li><b>Comece pela etapa 1</b>São seis etapas em ordem, da preparação ao equilíbrio livre. As aulas são online, para assistir quando e onde você quiser, no celular, tablet ou computador.</li>
+      <li><b>Qualquer dúvida, fale com a gente</b><a href="https://wa.me/5512996830182?text=Ol%C3%A1!%20Comprei%20a%20Oficina%20de%20Handstand%20e%20estou%20com%20uma%20d%C3%BAvida." target="_blank" rel="noopener">Chamar no WhatsApp</a></li>
+    </ol>
+  </div>
+
+  <div class="up">
+    <div class="tag">Só para quem comprou a Oficina de Handstand</div>
+    <h2>Comunidade Skull pela metade do preço</h2>
+    <p class="sub2">Quem faz a Oficina entra na Comunidade com 50% de desconto. Você continua treinando depois do Handstand, com a programação de 2027 completa.</p>
+    <div class="price"><s>R$ 397</s><b>R$ 197</b><em>50% de desconto</em></div>
+    <ul class="inc">
+      <li><b>Todos os programas do Método Skull</b> em uma área de membros: Desafio 21, Projeto 60, Oficina de Handstand e Joelhos de Aço</li>
+      <li><b>Programação de 2027 completa</b>, mês a mês, com desafios e oficinas ao vivo</li>
+      <li><b>Live mensal com o Felipe</b> para tirar dúvidas, na primeira segunda-feira do mês, às 20h</li>
+    </ul>
+    <a class="btn" id="lnkUp" href="https://pay.hotmart.com/U109087184L?off=89kjdto7&amp;bid=1798669875989" target="_blank" rel="noopener">Quero 50% OFF</a>
+    <p class="fine">O desconto já vai aplicado no link. Se não aparecer no pagamento, chame a gente no WhatsApp.</p>
+  </div>
+
+  <footer>Skull Calistenia CT · Taubaté/SP<br><a href="https://instagram.com/skullcalisteniact" target="_blank" rel="noopener">@skullcalisteniact</a></footer>
+</div>
+<script>
+/* Rastreio de origem do upsell: passa sck/src para o checkout da Comunidade */
+(function(){try{
+  var a=document.getElementById('lnkUp'),u=new URL(a.href);
+  u.searchParams.set('sck','comunidade_upsell_handstand');u.searchParams.set('src','upsell_handstand');
+  a.setAttribute('href',u.toString());
+}catch(e){}})();
+</script>
+</body>
+</html>
