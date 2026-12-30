@@ -3,6 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script>
+/* Teste A/B: 50% vai para a variante B (/comunidade-b/). Escolha fica salva no aparelho.
+   Para forçar: ?v=a ou ?v=b */
+(function(){try{
+  var q=new URLSearchParams(location.search), v=q.get('v'), k='skull_ab_comunidade';
+  if(v!=='a'&&v!=='b'){try{v=localStorage.getItem(k);}catch(e){}}
+  if(v!=='a'&&v!=='b'){v=Math.random()<0.5?'a':'b';}
+  try{localStorage.setItem(k,v);}catch(e){}
+  if(v==='b'){q.delete('v');var qs=q.toString();location.replace('../comunidade-b/'+(qs?'?'+qs:'')+location.hash);}
+}catch(e){}})();
+</script>
 <title>Comunidade Skull</title>
 <meta name="claude:search" content="Página de vendas da Comunidade Skull, o treino online de calistenia do Método Skull, com ciclos mensais, programas inclusos, depoimentos de alunos e a oferta anual. Visual escuro com laranja e roxo, títulos grandes e botão de inscrição. Parece uma landing page de lançamento de infoproduto de treino.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -295,7 +306,7 @@ footer{padding:32px 20px;text-align:center;color:var(--mut);font-size:14px}
   var q=new URLSearchParams(location.search), s=q.get('sck')||q.get('src')||[q.get('utm_source'),q.get('utm_campaign')].filter(Boolean).join('_');
   if(!s && document.referrer){var r=new URL(document.referrer); s=(r.hostname===location.hostname)?('site_'+(r.pathname.replace(/^\/link\/?/,'').split('/')[0]||'bio')):r.hostname.replace(/^www\./,'');}
   s=(s||'direto').replace(/[^a-zA-Z0-9_.-]/g,'').slice(0,60)||'direto';
-  document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(function(a){var u=new URL(a.href); u.searchParams.set('sck','comunidade_'+s); u.searchParams.set('src',s); a.setAttribute('href',u.toString());});
+  document.querySelectorAll('a[href*="pay.hotmart.com"]').forEach(function(a){var u=new URL(a.href); u.searchParams.set('sck','comunidadeA_'+s); u.searchParams.set('src',s); a.setAttribute('href',u.toString());});
 }catch(e){}})();
 </script>
 </body>
