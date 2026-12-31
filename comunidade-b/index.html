@@ -6,194 +6,193 @@
 <meta name="robots" content="noindex">
 <title>Comunidade Skull</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-:root{color-scheme:dark;--bg:#0A0A0A;--s:#141210;--s2:#1E1B18;--fg:#F5F0EB;--mut:#A8A29B;--or:#FF5E00;--line:#2A2622}
+:root{color-scheme:light;--bg:#F4EEE3;--paper:#FFFBF4;--ink:#16130F;--mut:#6B635A;--or:#E8520A;--line:#DDD3C3;--dark:#16130F}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--fg);font:17px/1.6 'DM Sans',system-ui,sans-serif;overflow-x:clip;padding-bottom:84px}
-h1,h2,h3{font-family:'Bebas Neue',Impact,sans-serif;font-weight:400;line-height:1;margin:0 0 .4em;letter-spacing:.5px}
-h1{font-size:clamp(46px,10vw,88px)}
-h2{font-size:clamp(34px,6.5vw,52px)}
-h3{font-size:26px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 'Inter',system-ui,sans-serif;overflow-x:clip;padding-bottom:78px}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:700;line-height:1.08;margin:0 0 .5em;letter-spacing:-.5px;text-wrap:balance}
+h1{font-size:clamp(38px,7vw,68px)}
+h2{font-size:clamp(28px,4.6vw,42px)}
+h3{font-size:22px}
+em{font-style:italic;color:var(--or)}
 p{margin:0 0 1em}
-section{padding:56px 20px}
-.w{max-width:960px;margin:0 auto}
-.n{max-width:640px}
+section{padding:72px 20px}
+.w{max-width:1000px;margin:0 auto}.n{max-width:620px}
 .mut{color:var(--mut)}
-.or{color:var(--or)}
-.btn{display:inline-block;background:var(--or);color:#0A0A0A;font-weight:700;font-size:18px;text-decoration:none;padding:18px 32px;border-radius:8px;min-height:44px;text-align:center}
-.btn:hover{filter:brightness(1.1)}
-.btn:focus-visible{outline:3px solid var(--fg);outline-offset:3px}
-.btn.ghost{background:transparent;color:var(--fg);border:2px solid var(--line);font-size:16px;padding:13px 24px}
-.top{display:flex;align-items:center;justify-content:space-between;gap:16px;max-width:960px;margin:0 auto;padding:20px}
-.top img{width:120px;height:auto;display:block}
-.top a{color:var(--mut);font-size:14px;text-decoration:none}
-.hero{padding-top:24px}
-.hero .grid2{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:40px;align-items:center}
-.kick{font-size:14px;letter-spacing:2px;text-transform:uppercase;color:var(--or);font-weight:700;margin-bottom:10px}
-.hero p.lead{font-size:20px}
-.offer{background:var(--s);border:1px solid var(--line);border-radius:16px;padding:28px;text-align:center}
-.offer .big{font-family:'Bebas Neue',sans-serif;font-size:clamp(44px,11vw,76px);line-height:1;color:var(--or)}
-.offer .alt{font-size:19px;margin:4px 0 6px}
-.offer .btn{display:block;margin-top:18px}
-.offer ul{list-style:none;padding:0;margin:20px 0 0;text-align:left}
-.offer li{padding:8px 0 8px 28px;position:relative;font-size:16px;border-top:1px solid var(--line)}
-.offer li::before{content:"";position:absolute;left:0;top:16px;width:12px;height:12px;border-radius:50%;background:var(--or)}
-.note{font-size:14px;color:var(--mut);margin:12px 0 0}
-.monthly{margin-top:18px;padding-top:16px;border-top:1px solid var(--line)}
-.monthly a{display:block}
-.band{background:var(--s)}
-.video{aspect-ratio:16/9;background:var(--s);border-radius:12px;overflow:hidden}
-.video iframe{width:100%;height:100%;border:0}
-.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:14px;margin-top:24px}
-.card{background:var(--s2);border-radius:12px;padding:22px}
-.band .card{background:var(--bg)}
-.card h3{color:var(--or);margin-bottom:6px}
-.card p{margin:0;color:var(--mut);font-size:16px}
-.week{display:grid;gap:10px;margin-top:24px}
-.week .row{display:grid;grid-template-columns:110px 1fr;gap:16px;background:var(--s2);border-radius:10px;padding:16px 20px}
-.week .row b{color:var(--or)}
-.mods{display:grid;gap:8px;margin-top:24px}
-.mod{display:flex;justify-content:space-between;gap:16px;align-items:baseline;background:var(--bg);border-radius:10px;padding:16px 18px;flex-wrap:wrap}
-.mod small{display:block;color:var(--mut);font-size:15px;margin-top:2px}
-.mod .v{color:var(--mut);white-space:nowrap;text-decoration:line-through;text-decoration-thickness:1px}
-.tot{text-align:right;margin-top:12px;font-size:18px}
-.tot s{color:var(--mut)}
-.quotes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:14px;margin-top:24px}
-.quote{background:var(--s2);border-radius:12px;padding:22px;border-top:3px solid var(--or)}
-.quote p{font-size:17px}
-.quote cite{font-style:normal;font-weight:700;color:var(--or)}
-.stars{color:#F5B301;letter-spacing:3px;margin-bottom:4px}
-.res{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:12px;display:block}
-.fig{margin:0}.fig figcaption{font-weight:700;margin-top:8px}
-.bio{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:36px;align-items:center}
-.bio img{width:100%;height:auto;border-radius:12px;display:block}
-details{background:var(--s2);border-radius:10px;padding:16px 20px;margin-top:10px}
-summary{cursor:pointer;font-weight:700;font-size:18px;min-height:28px}
-details p{margin:12px 0 0;color:var(--mut)}
-.final{text-align:center}
-.final .btn{display:inline-block}
-footer{padding:28px 20px;text-align:center;color:var(--mut);font-size:14px}
-.sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(10,10,10,.96);border-top:1px solid var(--line);padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));display:flex;gap:14px;align-items:center;justify-content:center;z-index:10}
-.sticky span{font-size:15px}
-.sticky .btn{padding:12px 22px;font-size:16px}
-@media(max-width:760px){.hero .grid2,.bio{grid-template-columns:1fr}.bio img{max-width:340px}.week .row{grid-template-columns:1fr;gap:2px}section{padding:44px 18px}.sticky span{display:none}.sticky .btn{width:100%}}
+.btn{display:inline-block;background:var(--ink);color:#fff;font-weight:700;font-size:17px;text-decoration:none;padding:17px 30px;border-radius:999px;min-height:44px;text-align:center}
+.btn:hover{background:var(--or)}
+.btn.or{background:var(--or)}.btn.or:hover{background:var(--ink)}
+.btn.line{background:transparent;color:var(--ink);border:2px solid var(--ink)}.btn.line:hover{background:var(--ink);color:#fff}
+.btn:focus-visible{outline:3px solid var(--or);outline-offset:3px}
+.eyebrow{font-size:13px;letter-spacing:2px;text-transform:uppercase;font-weight:700;color:var(--or);margin-bottom:14px}
+.top{max-width:1000px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;padding:20px}
+.top img{width:112px;height:auto;display:block;filter:invert(1)}
+.top a.t{font-size:14px;font-weight:700;color:var(--ink);text-decoration:none;border-bottom:2px solid var(--or)}
+.hero{padding:24px 20px 72px}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:48px;align-items:center}
+.hero p.lead{font-size:20px;color:var(--mut);max-width:520px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:28px}
+.cta small{color:var(--mut);font-size:14px}
+.arch{aspect-ratio:3/4;border-radius:999px 999px 24px 24px;overflow:hidden;background:var(--ink);position:relative}
+.arch img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;display:block}
+.arch figcaption{position:absolute;left:0;right:0;bottom:0;padding:48px 20px 18px;background:linear-gradient(transparent,rgba(0,0,0,.75));color:#fff;font-size:14px}
+.arch{margin:0}
+.hero .w.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:0}
+.facts{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-top:2px solid var(--ink);border-bottom:2px solid var(--ink);margin-top:56px}
+.facts div{padding:18px 8px;text-align:center;border-right:1px solid var(--line)}
+.facts div:last-child{border-right:0}
+.facts b{display:block;font-family:'Fraunces',serif;font-size:clamp(26px,5vw,40px);line-height:1}
+.facts span{font-size:13px;color:var(--mut)}
+.paper{background:var(--paper)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.checks{list-style:none;padding:0;margin:0}
+.checks li{padding:14px 0 14px 36px;border-bottom:1px solid var(--line);position:relative}
+.checks li::before{content:"✓";position:absolute;left:0;top:13px;width:24px;height:24px;border-radius:50%;background:var(--or);color:#fff;font-size:14px;display:grid;place-items:center;font-weight:700}
+.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin-top:36px;position:relative}
+.timeline::before{content:"";position:absolute;left:0;right:0;top:14px;height:2px;background:var(--ink)}
+.tl{padding:0 16px 0 0;position:relative}
+.tl i{display:block;width:30px;height:30px;border-radius:50%;background:var(--or);border:4px solid var(--bg);margin-bottom:14px;position:relative}
+.tl b{font-family:'Fraunces',serif;font-size:20px;display:block}
+.tl span{font-size:15px;color:var(--mut);display:block;margin-top:4px}
+.stack .mod{display:flex;justify-content:space-between;gap:16px;align-items:baseline;padding:16px 0;border-bottom:1px solid var(--line);flex-wrap:wrap}
+.stack small{display:block;color:var(--mut);font-size:15px}
+.stack .v{white-space:nowrap;color:var(--mut);text-decoration:line-through}
+.tot{text-align:right;margin-top:14px;font-size:18px}.tot s{color:var(--mut)}
+.plans{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:18px;margin-top:32px;align-items:stretch}
+.plan{background:var(--paper);border:2px solid var(--line);border-radius:22px;padding:30px;display:flex;flex-direction:column}
+.plan.best{background:var(--ink);color:#fff;border-color:var(--ink)}
+.plan .badge{align-self:flex-start;background:var(--or);color:#fff;font-size:12px;letter-spacing:1.5px;text-transform:uppercase;font-weight:700;padding:4px 12px;border-radius:999px;margin-bottom:14px}
+.plan .price{font-family:'Fraunces',serif;font-weight:700;font-size:clamp(40px,7vw,56px);line-height:1}
+.plan .sub{margin:6px 0 16px;color:var(--mut)}
+.plan.best .sub,.plan.best .mut{color:#C9C0B3}
+.plan ul{list-style:none;padding:0;margin:0 0 22px;font-size:16px}
+.plan li{padding:6px 0 6px 24px;position:relative}
+.plan li::before{content:"";position:absolute;left:0;top:15px;width:10px;height:10px;border-radius:50%;background:var(--or)}
+.plan .btn{margin-top:auto}
+.plan.best .btn{background:var(--or)}.plan.best .btn:hover{background:#fff;color:var(--ink)}
+.plan .note{font-size:14px;margin:12px 0 0;text-align:center}
+.q{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:18px;margin-top:32px}
+.quote{background:var(--paper);border-radius:18px;padding:26px;border:1px solid var(--line)}
+.quote p{font-family:'Fraunces',serif;font-size:19px;line-height:1.45}
+.quote cite{font-style:normal;font-weight:700;font-size:15px}
+.stars{color:#E0A100;letter-spacing:3px;margin-bottom:6px}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:20px}
+.res figure{margin:0}.res img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;border-radius:18px;display:block}
+.res figcaption{font-weight:700;margin-top:6px}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-family:'Fraunces',serif;font-weight:700;font-size:20px;min-height:28px}
+details p{margin:10px 0 0;color:var(--mut)}
+.dark{background:var(--dark);color:#fff;text-align:center}
+.dark p{color:#C9C0B3}
+.dark .btn{background:var(--or)}.dark .btn:hover{background:#fff;color:var(--ink)}
+footer{padding:28px 20px;text-align:center;font-size:14px;color:var(--mut)}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:#fff;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));display:flex;gap:14px;align-items:center;justify-content:center;z-index:10}
+.sticky .btn{background:var(--or);padding:12px 24px;font-size:16px}
+@media(max-width:780px){
+ .hero .w,.two,.plans{grid-template-columns:1fr}
+ .arch{max-width:340px;margin:0 auto}
+ .timeline{grid-template-columns:1fr;gap:18px}.timeline::before{left:14px;right:auto;top:0;bottom:0;width:2px;height:auto}
+ .tl{padding-left:46px}.tl i{position:absolute;left:0;top:0;margin:0}
+ section{padding:52px 18px}.sticky span{display:none}.sticky .btn{width:100%}
+}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
-<div class="top"><img src="../comunidade/img/logo-skull.png" alt="Skull Calistenia"><a href="#faq">Dúvidas</a></div>
+<div class="top"><img src="../comunidade/img/logo-skull.png" alt="Skull Calistenia"><a class="t" href="#planos">Ver planos</a></div>
 
-<section class="hero">
-  <div class="w grid2">
-    <div>
-      <div class="kick">Comunidade Skull</div>
-      <h1>Treine calistenia o ano inteiro, com o Felipe conduzindo.</h1>
-      <p class="lead">Um ciclo de treino novo por mês, aula toda semana e uma turma treinando junto. De casa, do parque ou de onde estiver.</p>
-      <p class="mut">+10 anos de método. +1.000 alunos entre CT e digital.</p>
-    </div>
-    <div class="offer" id="oferta">
-      <div class="mut">Plano anual</div>
-      <div class="big">12x R$ 41,06</div>
-      <div class="alt">ou R$ 397 à vista</div>
-      <p class="mut" style="margin:0">Cerca de R$ 1,09 por dia, à vista.</p>
-      <a class="btn" href="https://pay.hotmart.com/U109087184L?off=6kfnvf9h&amp;bid=1798670109929">Quero entrar na Comunidade</a>
-      <p class="note">Garantia de 15 dias. A assinatura renova a cada 12 meses.</p>
-      <ul>
-        <li>Todos os programas do Método Skull</li>
-        <li>Ciclos mensais, lives e oficinas</li>
-        <li>Grupos no WhatsApp com a turma</li>
-      </ul>
-      <div class="monthly">
-        <p class="note" style="margin:0 0 10px">Prefere não se comprometer com o ano todo?</p>
-        <a class="btn ghost" href="https://pay.hotmart.com/U109087184L?off=2wvv9f0k">Pagar R$ 67 por mês</a>
-        <p class="note">Mesmo acesso. Cancele quando quiser.</p>
-      </div>
-    </div>
+<section class="hero"><div class="w">
+  <div>
+    <div class="eyebrow">Comunidade Skull</div>
+    <h1>Seu treino do ano inteiro, <em>conduzido por quem ensina calistenia há mais de 10 anos.</em></h1>
+    <p class="lead">Um ciclo novo por mês, aula toda semana e uma turma treinando junto. Você só precisa abrir o app e seguir.</p>
+    <div class="cta"><a class="btn or" href="#planos">Escolher meu plano</a><small>Garantia de 15 dias</small></div>
   </div>
+  <figure class="arch"><img src="../comunidade/img/felipe.webp" alt="Felipe Peloggia no CT Skull"><figcaption>Felipe Peloggia, criador do Método Skull</figcaption></figure>
+</div>
+<div class="w facts"><div><b>+10</b><span>anos de método</span></div><div><b>+1.000</b><span>alunos entre CT e digital</span></div><div><b>12</b><span>ciclos de treino por ano</span></div></div>
 </section>
 
-<section style="padding-top:0">
-  <div class="w"><div class="video"><iframe src="https://www.youtube-nocookie.com/embed/GB-zs-NyrYE" title="Aula 7: lançamento da Comunidade Skull" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe></div></div>
-</section>
+<section class="paper"><div class="w two">
+  <div>
+    <h2>Você não precisa ser forte para começar.</h2>
+    <p class="mut">Precisa de um método que se adapte ao seu corpo de hoje.</p>
+  </div>
+  <ul class="checks">
+    <li>Quer mudar o corpo e a disposição, mas não se encaixou na academia.</li>
+    <li>Tem pouco tempo e quer treino curto, que funcione.</li>
+    <li>Quer treinar no seu ritmo, com segurança e progressão.</li>
+    <li>Quer aprender da primeira barra à parada de mão, muscle-up ou front lever.</li>
+    <li>Treina melhor quando tem uma turma puxando junto.</li>
+  </ul>
+</div></section>
 
-<section class="band">
-  <div class="w">
-    <h2>Sua semana na Comunidade</h2>
-    <p class="mut n">Você sabe o que fazer em cada dia, sem montar treino sozinho.</p>
-    <div class="week">
-      <div class="row"><b>Segunda</b><span>O comando da semana: o que todo mundo vai treinar.</span></div>
-      <div class="row"><b>Quarta</b><span>Tutorial exclusivo de técnica, do básico ao avançado.</span></div>
-      <div class="row"><b>Sexta</b><span>Check-in com vídeo: você mostra o seu treino para a turma.</span></div>
-      <div class="row"><b>Todo mês</b><span>Live de orientação com o Felipe na primeira segunda-feira, às 20h, com dúvidas na hora e correção de execução.</span></div>
+<section><div class="w">
+  <h2>Como é o seu mês</h2>
+  <p class="mut n">Todo mês tem um ciclo de treino com começo, meio e fim. Você sempre sabe o que fazer.</p>
+  <div class="timeline">
+    <div class="tl"><i></i><b>Segunda</b><span>O comando da semana: o que todo mundo vai treinar.</span></div>
+    <div class="tl"><i></i><b>Quarta</b><span>Tutorial exclusivo de técnica, do básico ao avançado.</span></div>
+    <div class="tl"><i></i><b>Sexta</b><span>Check-in com vídeo: mostre o seu treino para a turma.</span></div>
+    <div class="tl"><i></i><b>1ª segunda do mês</b><span>Live com o Felipe, às 20h: dúvidas na hora e correção de execução.</span></div>
+  </div>
+</div></section>
+
+<section class="paper"><div class="w two">
+  <div>
+    <h2>Todos os programas do Método Skull, num lugar só.</h2>
+    <p class="mut">Ciclos mensais, desafios, oficinas e encontros ao vivo. Separados, custariam muito mais.</p>
+    <div class="tot" style="text-align:left">Separados: <s id="tot"></s></div>
+  </div>
+  <div class="stack" id="mods"></div>
+</div></section>
+
+<section id="planos"><div class="w">
+  <div class="eyebrow" style="text-align:center">Planos</div>
+  <h2 style="text-align:center">Escolha como quer treinar</h2>
+  <div class="plans">
+    <div class="plan best">
+      <span class="badge">Mais vantajoso</span>
+      <div class="price">12x R$ 41,06</div>
+      <div class="sub">ou R$ 397 à vista, cerca de R$ 1,09 por dia</div>
+      <ul><li>Plano anual com todos os programas</li><li>Ciclos, lives, oficinas e grupos</li><li>Garantia de 15 dias</li></ul>
+      <a class="btn" href="https://pay.hotmart.com/U109087184L?off=6kfnvf9h&amp;bid=1798670109929">Quero o plano anual</a>
+      <p class="note mut">Renova automaticamente a cada 12 meses.</p>
     </div>
-  </div>
-</section>
-
-<section>
-  <div class="w">
-    <h2>É para você que</h2>
-    <div class="cols">
-      <div class="card"><h3>Não curte academia</h3><p>Quer mudar o corpo e a disposição sem depender da rotina de academia.</p></div>
-      <div class="card"><h3>Tem pouco tempo</h3><p>Precisa de treino curto, que funcione.</p></div>
-      <div class="card"><h3>Quer evoluir</h3><p>Da primeira barra à parada de mão, muscle-up ou front lever, com progressão e segurança.</p></div>
-      <div class="card"><h3>Treina melhor em turma</h3><p>Rende mais com alguém puxando junto.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="band">
-  <div class="w">
-    <h2>Tudo o que entra com você</h2>
-    <p class="mut n">Todos os programas ficam dentro da Comunidade, num lugar só.</p>
-    <div class="mods" id="mods"></div>
-    <div class="tot">Separados: <s id="tot"></s></div>
-    <p style="text-align:center;margin:28px 0 0"><a class="btn" href="https://pay.hotmart.com/U109087184L?off=6kfnvf9h&amp;bid=1798670109929">Quero entrar na Comunidade</a></p>
-  </div>
-</section>
-
-<section>
-  <div class="w">
-    <h2>Quem já treina com a gente</h2>
-    <div class="quotes" id="quotes"></div>
-    <div class="cols" style="margin-top:20px">
-      <figure class="fig"><img class="res" src="../comunidade/img/alex.webp" alt="Alex antes e depois"><figcaption>Alex</figcaption></figure>
-      <figure class="fig"><img class="res" src="../comunidade/img/rafael.webp" alt="Rafael antes e depois"><figcaption>Rafael</figcaption></figure>
+    <div class="plan">
+      <div class="price">R$ 67<span style="font-size:20px;font-weight:500">/mês</span></div>
+      <div class="sub">Assinatura mensal</div>
+      <ul><li>Mesmo acesso do plano anual</li><li>Cancele quando quiser</li></ul>
+      <a class="btn line" href="https://pay.hotmart.com/U109087184L?off=2wvv9f0k">Quero pagar por mês</a>
     </div>
   </div>
-</section>
+</div></section>
 
-<section class="band">
-  <div class="w bio">
-    <img src="../comunidade/img/felipe.webp" alt="Felipe Peloggia no CT Skull">
-    <div>
-      <h2>Quem conduz o seu treino</h2>
-      <p>Felipe Peloggia, educador físico e criador do Método Skull. Há mais de 10 anos ensina calistenia para gente comum, de quem nunca fez uma flexão a quem quer a parada de mão.</p>
-      <p>Mais de 1.000 alunos já treinaram com ele, entre o CT Skull e o digital.</p>
-    </div>
+<section class="paper"><div class="w">
+  <h2>Quem já treina com a gente</h2>
+  <div class="q" id="quotes"></div>
+  <div class="res">
+    <figure><img src="../comunidade/img/alex.webp" alt="Alex antes e depois"><figcaption>Alex</figcaption></figure>
+    <figure><img src="../comunidade/img/rafael.webp" alt="Rafael antes e depois"><figcaption>Rafael</figcaption></figure>
   </div>
-</section>
+</div></section>
 
-<section id="faq">
-  <div class="w n">
-    <h2>Perguntas frequentes</h2>
-    <div id="faqList"></div>
-  </div>
-</section>
+<section><div class="w n">
+  <h2>Perguntas frequentes</h2>
+  <div id="faqList"></div>
+</div></section>
 
-<section class="final band">
-  <div class="w">
-    <h2>Comece hoje. Você tem 15 dias para testar.</h2>
-    <p class="mut n" style="margin:0 auto 24px">Se em 15 dias você não sentir melhora, pede o reembolso e recebe todo o valor de volta.</p>
-    <a class="btn" href="https://pay.hotmart.com/U109087184L?off=6kfnvf9h&amp;bid=1798670109929">Quero entrar na Comunidade</a>
-  </div>
-</section>
+<section class="dark"><div class="w">
+  <h2>Comece hoje. Você tem 15 dias para testar.</h2>
+  <p class="n" style="margin:0 auto 26px">Se em 15 dias você não sentir melhora, pede o reembolso e recebe todo o valor de volta.</p>
+  <a class="btn" href="https://pay.hotmart.com/U109087184L?off=6kfnvf9h&amp;bid=1798670109929">Quero entrar na Comunidade</a>
+</div></section>
 
 <footer>Skull Calistenia · Taubaté, SP</footer>
-
-<div class="sticky"><span><b>12x R$ 41,06</b> ou R$ 397 à vista</span><a class="btn" href="#oferta">Quero entrar</a></div>
+<div class="sticky"><span><b>12x R$ 41,06</b> ou R$ 397 à vista</span><a class="btn" href="#planos">Quero entrar</a></div>
 
 <script>
 {
@@ -205,20 +204,6 @@ const mods=[
     ["Projeto 60","60 dias de foco e resultado, em turma.",297],
     ["Oficinas de movimento","Pelo menos 6 oficinas no ano: muscle-up, primeira barra, front lever e outras. R$ 97 cada.",582],
     ["Encontros com a Fernanda","Pelo menos 6 encontros ao vivo de alongamento, mobilidade, meditação e desenvolvimento pessoal. R$ 97 cada.",582]
-  ];
-  const months=[
-    ["Dezembro","20/12 a 10/01",["Ciclo Base: as aulas da Semana de Calistenia","Teste Skull de entrada","Desafio Não Zera nas Festas (24/12 a 03/01)"]],
-    ["Janeiro","11 a 31/01",["Desafio 21 Dias, todo mundo junto"]],
-    ["Fevereiro","",["Ciclo de força de barra","Desafio Primeira Barra","Oficina de Muscle-up, ao vivo em 27/02"]],
-    ["Março","01/03 a 29/04",["Projeto 60, primeira turma"]],
-    ["Abril","",["Ombro e equilíbrio, dentro do Projeto 60","Teste Skull no fim do Projeto 60","Oficina de Handstand, ao vivo em 24/04"]],
-    ["Maio","",["Joelhos de Aço: mobilidade e articulações","Desafio 30 Dias de Mobilidade"]],
-    ["Junho","",["Core e postura","Desafio Prancha Progressiva","Nova oficina de movimento, ao vivo em 26/06"]],
-    ["Julho","05 a 25/07",["Desafio 21 Dias, edição de férias","Teste Skull"]],
-    ["Agosto","",["Força de empurrar: flexão e paralelas","Desafio Flexão Completa","Nova oficina de movimento, ao vivo em 28/08"]],
-    ["Setembro","",["Pernas e potência","Desafio Escada de Agachamento"]],
-    ["Outubro e novembro","04/10 a 04/12",["Projeto 60, segunda turma","Teste Skull no fim, em 04/12"]],
-    ["Dezembro","",["Semana de Calistenia 2027","Retrospectiva do ano"]]
   ];
   
   const brl=v=>"R$ "+v.toLocaleString("pt-BR");
@@ -246,7 +231,7 @@ const faq=[
 }
 </script>
 <script>
-/* Teste A/B: variante B. Marca a variante no sck da Hotmart. */
+/* Teste A/B: variante B (design claro/editorial). Marca a variante no sck da Hotmart. */
 (function(){try{
   try{localStorage.setItem('skull_ab_comunidade','b');}catch(e){}
   var q=new URLSearchParams(location.search), s=q.get('sck')||q.get('src')||[q.get('utm_source'),q.get('utm_campaign')].filter(Boolean).join('_');
