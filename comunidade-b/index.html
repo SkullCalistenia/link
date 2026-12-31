@@ -11,7 +11,7 @@
 :root{color-scheme:light;--bg:#F4EEE3;--paper:#FFFBF4;--ink:#16130F;--mut:#6B635A;--or:#E8520A;--line:#DDD3C3;--dark:#16130F}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 'Inter',system-ui,sans-serif;overflow-x:clip;padding-bottom:78px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 'Inter',system-ui,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:700;line-height:1.08;margin:0 0 .5em;letter-spacing:-.5px;text-wrap:balance}
 h1{font-size:clamp(38px,7vw,68px)}
 h2{font-size:clamp(28px,4.6vw,42px)}
@@ -91,15 +91,12 @@ details p{margin:10px 0 0;color:var(--mut)}
 .dark p{color:#C9C0B3}
 .dark .btn{background:var(--or)}.dark .btn:hover{background:#fff;color:var(--ink)}
 footer{padding:28px 20px;text-align:center;font-size:14px;color:var(--mut)}
-.sticky{position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:#fff;padding:12px 16px calc(12px + env(safe-area-inset-bottom,0px));display:flex;gap:14px;align-items:center;justify-content:center;z-index:10}
-.sticky .btn{background:var(--or);padding:12px 24px;font-size:16px}
 @media(max-width:780px){
  .hero .w,.two,.plans{grid-template-columns:1fr}
  .arch{max-width:340px;margin:0 auto}
  .timeline{grid-template-columns:1fr;gap:18px}.timeline::before{left:14px;right:auto;top:0;bottom:0;width:2px;height:auto}
  .tl{padding-left:46px}.tl i{position:absolute;left:0;top:0;margin:0}
- section{padding:52px 18px}.sticky span{display:none}.sticky .btn{width:100%}
-}
+ section{padding:52px 18px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -199,7 +196,6 @@ footer{padding:28px 20px;text-align:center;font-size:14px;color:var(--mut)}
 </div></section>
 
 <footer>Skull Calistenia · Taubaté, SP</footer>
-<div class="sticky"><span><b>12x R$ 41,06</b> ou R$ 397 à vista</span><a class="btn" href="#planos">Quero entrar</a></div>
 
 <script>
 {
